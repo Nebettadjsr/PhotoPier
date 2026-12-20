@@ -1,0 +1,14 @@
+-keep public class local.photopier.Main { public *; }
+-keep class org.bouncycastle.jcajce.provider.digest.MD4$Digest { public <init>(); }
+-keep class org.bouncycastle.jcajce.provider.symmetric.AES$AESCMAC { public <init>(); }
+-keepclassmembers enum * { public static **[] values(); public static ** valueOf(java.lang.String); }
+-dontwarn javax.security.auth.**
+-dontwarn org.ietf.jgss.**
+-dontwarn javax.naming.**
+-dontwarn java.beans.**
+-dontwarn javax.management.**
+-dontwarn javax.servlet.**
+-dontwarn org.bouncycastle.**
+-dontwarn java.awt.**
+-dontwarn javax.annotation.**
+-dontoptimize
