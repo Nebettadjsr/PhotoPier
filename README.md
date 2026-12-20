@@ -2,7 +2,7 @@
 
 Mit PhotoPier kannst du Fotos direkt vom Android-Handy über WLAN in einen freigegebenen Ordner auf deinem PC kopieren. Die App sucht im lokalen Netzwerk nach Computern und zeigt deren Namen an, wenn sie verfügbar sind.
 
-**[APK herunterladen](https://github.com/Nebettadjsr/PhotoPier/releases/latest)** · Android 8 oder neuer
+**[APK herunterladen](https://raw.githubusercontent.com/Nebettadjsr/PhotoPier/v1.1.1/downloads/PhotoPier-1.1.1.apk)** · Android 8 oder neuer
 
 ## Fotos übertragen
 
